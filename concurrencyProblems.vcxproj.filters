@@ -20,5 +20,11 @@
     <ClCompile Include="problem1_lockfree.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
+    <ClCompile Include="queue_locking.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="queue_lockfree.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
   </ItemGroup>
 </Project>

@@ -142,6 +142,8 @@
     <ClCompile Include="main.cpp" />
     <ClCompile Include="problem1_lockfree.cpp" />
     <ClCompile Include="problem1_locking.cpp" />
+    <ClCompile Include="queue_lockfree.cpp" />
+    <ClCompile Include="queue_locking.cpp" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
